@@ -1,0 +1,6 @@
+{
+  "name": "Sheru Bhai",
+  "description": "3D open-world luxury lifestyle simulator featuring a customizable coastal mansion, glass showcase garage with 10 drivable supercars, rooftop helipad and personal helicopter, private airport with pilotable jet, and two flanking AI bodyguards. Made by Vansh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

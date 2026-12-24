@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Sheru Bhai</string>
+    <string name="app_subtitle">Coastal Luxury Simulator</string>
+    <string name="made_by_vansh">Made by Vansh</string>
+    <string name="play_action">Enter Empire</string>
+    <string name="credits_action">Credits</string>
+    <string name="about_action">About</string>
+    <string name="resume_action">Resume</string>
+    <string name="close_action">Close</string>
+    <string name="unlimited_balance_label">∞ \$999,999,999,999+</string>
+    <string name="interact_hint">Interact</string>
+    <string name="garage_title">Showcase Garage</string>
+    <string name="mansion_title">Mansion Editor</string>
+    <string name="bodyguards_title">Security Detail</string>
+    <string name="settings_title">Graphics &amp; World</string>
+    <string name="version_label">Version 1.0 • Edition Royale</string>
+</resources>
